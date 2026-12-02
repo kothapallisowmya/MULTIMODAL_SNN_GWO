@@ -1,0 +1,14 @@
+{
+    "accuracy": 0.7402597402597403,
+    "precision_macro": 0.6686887063084097,
+    "recall_macro": 0.7037170682699236,
+    "f1_macro": 0.6835474604383588,
+    "train_samples": 8312,
+    "validation_samples": 2079,
+    "classes": [
+        "negative",
+        "neutral",
+        "positive",
+        "very negative"
+    ]
+}

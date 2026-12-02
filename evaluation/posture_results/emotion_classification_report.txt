@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+     bending       0.98      0.96      0.97      1200
+       lying       0.99      0.95      0.97      1200
+     sitting       0.96      0.94      0.95      1200
+    standing       0.91      0.98      0.94      1200
+
+    accuracy                           0.96      4800
+   macro avg       0.96      0.96      0.96      4800
+weighted avg       0.96      0.96      0.96      4800

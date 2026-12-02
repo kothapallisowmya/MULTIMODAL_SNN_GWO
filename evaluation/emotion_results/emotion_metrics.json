@@ -1,0 +1,17 @@
+{
+    "model": "Emotion SNN + GWO",
+    "total_images": 981,
+    "classes": [
+        "anger",
+        "contempt",
+        "disgust",
+        "fear",
+        "happy",
+        "sadness",
+        "surprise"
+    ],
+    "accuracy": 0.9582059123343527,
+    "macro_precision": 0.9337861496651112,
+    "macro_recall": 0.9553212149107596,
+    "macro_f1_score": 0.9423190001987441
+}

@@ -1,0 +1,14 @@
+{
+    "model": "Posture SNN + GWO",
+    "total_images": 4800,
+    "classes": [
+        "bending",
+        "lying",
+        "sitting",
+        "standing"
+    ],
+    "accuracy": 0.9583333333333334,
+    "macro_precision": 0.9596728807831905,
+    "macro_recall": 0.9583333333333334,
+    "macro_f1_score": 0.9585260932806741
+}

@@ -1,0 +1,10 @@
+streamlit
+torch
+torchvision
+snntorch
+numpy
+pandas
+Pillow
+scikit-learn
+joblib
+matplotlib

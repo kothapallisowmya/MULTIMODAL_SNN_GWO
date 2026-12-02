@@ -1,0 +1,5 @@
+Scenario,Emotion,Emotion_Confidence,Posture,Posture_Confidence,Context,Context_Confidence,Overall_State,Average_Confidence
+Positive,Happy,88.16,Standing,98.33,Positive,51.82,Happy and Relaxed,79.44
+Very Negative,Sadness,91.93,Bending,99.95,Very Negative,94.67,Sad and Stressed,95.52
+Neutral,Happy,88.16,Standing,98.33,Neutral,54.55,Happy,80.35
+Negative,Sadness,58.31,Sitting,95.98,Negative,93.04,Sad and Low,82.44
